@@ -20,7 +20,7 @@ On incline un plateau en bois pour faire rouler une bille métallique dans un la
 ## Lien du projet et vidéo
 
 - **Dépôt GitHub (public) :** https://github.com/garda-taouil/LabyrintheABascule
-- **Vidéo de démonstration (1 min 58 s) :** [`Docs/Labyrinthe_a_bascule_etapes.mp4`](Docs/Labyrinthe_a_bascule_etapes.mp4). Sur GitHub, ouvrir le fichier puis cliquer sur **View raw** (ou l'icône de téléchargement) pour la regarder.
+- **Vidéo de démonstration (3 min 52 s, partie complète des 3 niveaux) :** [`Docs/Labyrinthe_a_bascule_etapes.mp4`](Docs/Labyrinthe_a_bascule_etapes.mp4). Sur GitHub, ouvrir le fichier puis cliquer sur **View raw** (ou l'icône de téléchargement) pour la regarder.
 
 ---
 
