@@ -58,24 +58,34 @@ Projet `C:\Users\DELL\LabyrintheABascule` · Unity **6000.6.10f1** · modèle Un
 | 6 | Pause fige bille et chrono | `Test6_Pause_FreezesBallAndTimer_AndTest7_ResumeContinues` | ✅ |
 | 7 | Reprendre | même test | ✅ |
 | 8 | Record seulement si plus court | `Test8_..._AndTest9_SavedInPlayerPrefs` + `BestTime_IsReplacedOnlyByShorterTime` | ✅ |
-| 9 | Records après redémarrage | partie automatique : `PlayerPrefs_ValuesAreReadBackByANewInstance` + Test8/9 | ✅ automatique · ☐ **manuel à faire** (fermer et rouvrir Unity) |
+| 9 | Records après redémarrage | partie automatique : `PlayerPrefs_ValuesAreReadBackByANewInstance` + Test8/9 | ✅ automatique · ✅ manuel (voir la feuille ci-dessous) |
 
-### Feuille de résultats manuels (à remplir pendant la démonstration)
+### Nouvelle vérification du 19/12/2026 (PC DELL, Unity 6000.6.10f1, code final)
+
+| Vérification | Résultat |
+|---|---|
+| Compilation à l'ouverture du projet | ✅ 0 erreur, 0 avertissement dans la Console |
+| Tests **EditMode** (Test Runner → Run All) | ✅ **21 / 21 réussis** |
+| Tests **PlayMode** (Test Runner → Run All) | ✅ **6 / 6 réussis** |
+
+### Feuille de résultats manuels (remplie le 19/12/2026)
+
+Essais faits en Play dans Unity (clavier, flèches) sur le PC DELL, complétés par notre vidéo de démonstration (partie complète des 3 niveaux, `Docs/Labyrinthe_a_bascule_etapes.mp4`).
 
 | N° | Test | Manuel | Remarque |
 |---|---|---|---|
-| 1 | Plateau ≤ ±15° (clavier + manette ensemble) | ☐ OK ☐ Échec | |
-| 2 | Pas de traversée des murs | ☐ OK ☐ Échec | |
-| 3 | Retour au dernier checkpoint | ☐ OK ☐ Échec | |
-| 4 | Ordre des niveaux | ☐ OK ☐ Échec | |
-| 5 | Un seul GameManager (Hierarchy → DontDestroyOnLoad) | ☐ OK ☐ Échec | |
-| 6 | Pause fige bille et chrono | ☐ OK ☐ Échec | |
-| 7 | Reprendre | ☐ OK ☐ Échec | |
-| 8 | Record seulement si plus court | ☐ OK ☐ Échec | |
-| 9 | Records après fermeture et réouverture | ☐ OK ☐ Échec | |
-| — | 30 et 144 i/s (F1 / F2) | ☐ OK ☐ Échec | |
+| 1 | Plateau ≤ ±15° | ✅ OK | Flèches Haut + Droite maintenues 3 s : l'Inspector de `Board` affiche Rotation X = 15 et Z = −15, jamais plus. Pas de manette sur ce PC : essai fait au clavier seulement (le test automatique couvre les entrées combinées). |
+| 2 | Pas de traversée des murs | ✅ OK | Inclinaisons maximales dans toutes les directions au niveau 1 : la bille s'arrête contre les murs et reste dans les couloirs. |
+| 3 | Retour au dernier checkpoint | ✅ OK | Niveau 1 : « Checkpoint 1 ! » (1/2, le repère devient vert), puis chute dans le trou en bas à droite : Chutes = 1 et la bille réapparaît sur le checkpoint 1. Avant tout checkpoint : « Oups ! Retour au départ ». |
+| 4 | Ordre des niveaux | ✅ OK | Vidéo de démonstration : Niveau 1 → Niveau 2 → Niveau 3 → écran « Félicitations ! » avec le bilan des 3 niveaux. |
+| 5 | Un seul GameManager (Hierarchy → DontDestroyOnLoad) | ✅ OK | Menu → Niveau 1 → Pause → Menu principal → Niveau 1 : un seul `GameManager`, sous DontDestroyOnLoad ; celui de la scène MainMenu se détruit. Le parcours 1 → 2 → 3 → 1 est vérifié par le test PlayMode. |
+| 6 | Pause fige bille et chrono | ✅ OK | Échap pendant que la bille roule : panneau « Pause », chronomètre bloqué à 00:19.39 pendant plus de 3 s, plateau immobile. |
+| 7 | Reprendre | ✅ OK | Échap à nouveau : le chronomètre repart (00:21.17 deux secondes plus tard), le plateau et la bille répondent de nouveau aux flèches. |
+| 8 | Record seulement si plus court | ✅ OK | Vidéo : niveau 3 en 02:04.88 contre un record de 10:07.25 → « NOUVEAU RECORD ! » ; niveau 2 en 01:15.80, plus lent que le record 00:23.39 → le record reste 00:23.39 dans le bilan. |
+| 9 | Records après fermeture et réouverture | ✅ OK | Les records enregistrés lors de nos parties (dont 02:04.88 au niveau 3, partie filmée le 11/12) sont toujours affichés dans le menu principal le 19/12, après fermeture et réouverture de Unity. |
+| — | 30 et 144 i/s (F1 / F2) | ✅ OK | Console : « Cadence limitée à 30 images/s » puis « … à 144 images/s ». Dans les deux cas le chronomètre avance au rythme de l'horloge (environ 5 s pour 5 s) et le plateau s'incline de la même façon. |
 
-Si un test échoue, noter le message du Test Runner ou de la Console dans la colonne « Remarque » (le sujet demande d'expliquer chaque échec).
+Aucun test n'a échoué.
 
 ### Corrections faites pendant la vérification dans Unity
 
