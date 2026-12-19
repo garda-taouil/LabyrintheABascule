@@ -23,9 +23,9 @@ On incline un plateau en bois pour faire rouler une bille métallique dans un la
 
 ---
 
-## 1. Lancer le projet (environ 5 minutes)
+## 1. Lancer le projet 
 
-**Depuis ce dépôt GitHub (le plus simple) :**
+**Depuis ce dépôt GitHub  :**
 
 1. Bouton vert **Code → Download ZIP**, puis extraire l'archive (ou `git clone https://github.com/garda-taouil/LabyrintheABascule.git`).
 2. **Unity Hub → Add → Add project from disk** → choisir le dossier extrait → l'ouvrir avec Unity 6 (6000.x). Le premier chargement recrée le dossier `Library` (quelques minutes).
@@ -33,7 +33,7 @@ On incline un plateau en bois pour faire rouler une bille métallique dans un la
 
 > `Labyrinthe → 1. Construire tout le projet` régénère les scènes à partir des scripts si besoin.
 
-**Dans un nouveau projet vide (méthode d'origine) :**
+**Dans un nouveau projet vide  :**
 
 
 **Prérequis :** Unity 6 (6000.x) installé avec Unity Hub. Vérifié avec **Unity 6000.6.10f1** (modèle Universal 3D) : 0 erreur, 21 tests EditMode et 6 tests PlayMode réussis. Le projet a été écrit pour le modèle **Universal 3D (URP)**, qui contient déjà l'Input System, TextMeshPro (dans le paquet Unity UI) et le Test Framework. Il fonctionne aussi avec le pipeline intégré (Built-in).
