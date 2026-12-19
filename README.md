@@ -2,7 +2,8 @@
 
 Projet 3 du document « Projets Unity » (A. EL Ghayoubi, ENSAM Casablanca, 2026-2027) — Master IDMS.
 
-**Réalisé en binôme par :** Nouhaila Garda et Nouhaila Taouil
+**Réalisé en binôme par :** Nouhaila Garda et Nouhaila 
+Comptes GitHub: nouhailagarda-art et nouhailatl31-jgp
 
 On incline un plateau en bois pour faire rouler une bille métallique dans un labyrinthe, éviter les trous, franchir les checkpoints et atteindre l'arrivée. Trois niveaux de difficulté croissante, un chronomètre, un meilleur temps par niveau (sauvegardé), un menu principal, un menu Pause, un écran de victoire et un écran de fin.
 
