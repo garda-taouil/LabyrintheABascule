@@ -2,6 +2,8 @@
 
 Projet 3 du document « Projets Unity » (A. EL Ghayoubi, ENSAM Casablanca, 2026-2027) — Master IDMS.
 
+**Réalisé en binôme par :** Nouhaila Garda et Nouhaila Taouil
+
 On incline un plateau en bois pour faire rouler une bille métallique dans un labyrinthe, éviter les trous, franchir les checkpoints et atteindre l'arrivée. Trois niveaux de difficulté croissante, un chronomètre, un meilleur temps par niveau (sauvegardé), un menu principal, un menu Pause, un écran de victoire et un écran de fin.
 
 | Niveau 1 — Premiers pas (facile) | Niveau 2 — Le Sentier du Merisier (intermédiaire) | Niveau 3 — Le Grand Dédale (difficile) |
@@ -129,5 +131,7 @@ Chaque script a un seul rôle ; les références se règlent dans l'Inspector (`
 - Le rendu du sujet demande aussi **une courte vidéo de démonstration** (à enregistrer, par exemple avec OBS ou le paquet Unity Recorder).
 
 ## 8. Crédits
+
+Projet réalisé en binôme par **Nouhaila Garda** et **Nouhaila Taouil** (Master IDMS, ENSAM Casablanca).
 
 Code, labyrinthes, textures de bois et de feutre, sprites d'interface et sons : créés pour ce projet. Police : LiberationSans (ressources TextMeshPro de Unity).
