@@ -18,7 +18,7 @@ On incline un plateau en bois pour faire rouler une bille métallique dans un la
 
 ## Lien du projet et vidéo
 
-- **Dépôt GitHub (public) :** https://github.com/nouhailagarda-art/LabyrintheABascule
+- **Dépôt GitHub (public) :** https://github.com/garda-taouil/LabyrintheABascule
 - **Vidéo de démonstration (1 min 58 s) :** [`Docs/Labyrinthe_a_bascule_etapes.mp4`](Docs/Labyrinthe_a_bascule_etapes.mp4). Sur GitHub, ouvrir le fichier puis cliquer sur **View raw** (ou l'icône de téléchargement) pour la regarder.
 
 ---
@@ -27,7 +27,7 @@ On incline un plateau en bois pour faire rouler une bille métallique dans un la
 
 **Depuis ce dépôt GitHub (le plus simple) :**
 
-1. Bouton vert **Code → Download ZIP**, puis extraire l'archive (ou `git clone https://github.com/nouhailagarda-art/LabyrintheABascule.git`).
+1. Bouton vert **Code → Download ZIP**, puis extraire l'archive (ou `git clone https://github.com/garda-taouil/LabyrintheABascule.git`).
 2. **Unity Hub → Add → Add project from disk** → choisir le dossier extrait → l'ouvrir avec Unity 6 (6000.x). Le premier chargement recrée le dossier `Library` (quelques minutes).
 3. Ouvrir la scène `Assets/LabyrintheABascule/Scenes/MainMenu` et appuyer sur **Play**.
 
